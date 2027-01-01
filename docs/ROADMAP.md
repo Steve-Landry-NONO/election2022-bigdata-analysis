@@ -18,6 +18,10 @@ Transformer le projet académique en étude de cas Data Analytics / Data Enginee
 | E22-05 — Portfolio | P1 | Rapport analytique, fiche projet, 5–8 figures fortes et/ou dashboard léger | Narratif du problème à l'évaluation ; résultats quantifiés vérifiables ; modes d'exécution ; limites et sources |
 | E22-06 — Extension temporelle | P2 | Second tour 2022, puis éventuellement 2017 | Validation séparée du périmètre, données définitives, clés/millésimes comparables, pas d'inférence de transferts individuels |
 
+## Complément méthodologique V1.1 — à valider
+
+Le [plan d’analyse enrichi](ANALYSIS_PLAN_V1.1.md) détaille les axes candidats, la comparaison contrôlée des ACP, l’extension optionnelle au grain bureau de vote, les modèles descriptifs et les critères de robustesse. Cette proposition ne modifie pas les décisions, statuts ni le périmètre de la baseline.
+
 ## Axes analytiques recommandés
 
 | Axe | Question | Données et méthode | Preuve portfolio |
